@@ -3,7 +3,7 @@
 Adobe Illustrator için otomatik kart montaj scripti.
 
 ## Versiyon
-**v1.2.0** - 17 Ocak 2026
+**v1.0** - 17 Ocak 2026
 
 ## Özellikler
 
@@ -11,7 +11,7 @@ Adobe Illustrator için otomatik kart montaj scripti.
 - ✅ 18 slot'luk montaj template'i desteği
 - ✅ Çoklu montaj dosyası oluşturma
 - ✅ Başlangıç noktası seçimi
-- ✅ Boş slot doldurma seçenekleri (Random / Son Kart / Boş Bırak)
+- ✅ Boş slot doldurma seçenekleri
 - ✅ Layer sırasını koruma
 - ✅ JSON log dosyası oluşturma
 
@@ -72,9 +72,6 @@ Log dosyası şunları içerir:
 - İşlem süresi
 
 ## SSS
-
-**S: Kartlar yanlış sırada görünüyor**
-C: Bu sorun v1.2.0'da düzeltildi. Layer sırası korunuyor.
 
 **S: İşlem çok uzun sürüyor**
 C: Kaydetme işlemi sistem performansına bağlı. SSD disk kullanımı önerilir.
